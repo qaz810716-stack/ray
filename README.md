@@ -1,10 +1,10 @@
 # 貓科頭部 3D 同基準面比對系統（Feline Head 3D Comparator）
 
 專為**雕塑、木雕粗胚起稿、繪畫造型研究與解剖教學**設計的互動式 3D 結構比對網頁工具。  
-將**家貓（*Felis catus*）、老虎（*Panthera tigris*）、獅子（*Panthera leo*，含母獅無鬃毛基準與雄獅含鬃毛變體）**鎖定於同一個空間基準面上，直觀對照頭骨斜率、吻部前伸量、眼線高度與肌肉體塊轉折。
+將 **家貓（*Felis catus*）、老虎（*Panthera tigris*）、獅子（*Panthera leo*，含母獅無鬃毛基準與雄獅含鬃毛變體）** 鎖定於同一個空間基準面上，直觀對照頭骨斜率、吻部前伸量、眼線高度與肌肉體塊轉折。
 
 👉 **線上立即使用（免登入，支援手機／平板／電腦）**：  
-**https://qaz810716-stack.github.io/ray/**
+**https://ray-art-worker.github.io/ray/**
 
 ---
 
